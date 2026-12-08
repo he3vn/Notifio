@@ -155,7 +155,7 @@ venv.bak/
 .ropeproject
 
 # mkdocs documentation
-/site
+# /site  (the `site/` landing page is committed on purpose - deployed to GitHub Pages)
 
 # mypy
 .mypy_cache/

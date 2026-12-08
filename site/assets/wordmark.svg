@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1076" height="156" viewBox="0 0 1076 156">
+  <rect width="156" height="156" rx="40" fill="#0a0908" stroke="#2e2c2a" stroke-width="4"/>
+  <path d="M78 40c-19 0-34 15-34 34 0 13 7 24 18 30v22h32v-22c11-6 18-17 18-30 0-19-15-34-34-34zm0 50a16 16 0 110-32 16 16 0 010 32z" fill="#7b6cff"/>
+  <text x="190" y="112" font-family="Inter, Helvetica, Arial, sans-serif" font-size="86" font-weight="700" fill="#ffffff" letter-spacing="-3">Notifio</text>
+</svg>
